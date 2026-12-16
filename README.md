@@ -1,6 +1,6 @@
-# America, in sync
+# America, in sync · Dark theme
 
-A lightweight, dependency-free time zone dashboard that compares representative U.S. time zones with Central Europe.
+A lightweight, dependency-free dark themed time zone dashboard that compares representative U.S. time zones with Central Europe.
 
 ## Run it
 
